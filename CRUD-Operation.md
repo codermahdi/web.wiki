@@ -3,4 +3,8 @@
 * Run the project
 `npm run dev`
 * Page Redirection importing Link component
-* Dynamic URL changing [id]
+* Dynamic URL changing [id]. Using {params}
+* Navbar
+* usePathname() - For active link
+* Fetching Data from demo API using async/await
+* Loading & Error
