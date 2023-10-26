@@ -8,3 +8,6 @@
 * usePathname() - For active link
 * Fetching Data from demo API using async/await
 * Loading & Error
+* To check Loading `await new Promise((resolve) => setTimeout(resolve, 3000)); // wait 3 Sec`
+* Check Promise Function
+* To use multiple API - `const [posts, users] = await Promise.all([getPostData(), getAllUsers()]);`
